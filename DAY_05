@@ -1,1 +1,235 @@
+mport java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   for(int i=0;i<a;i++,System.out.println()){
+       for(int j=0;j<a;j++){
+           if(i==0 || i==a-1 || j==0 ||j==a-1 )
+           System.out.print("* ");
+           else
+           System.out.print("  ");
+       }
+   }
+
+}
+}
+
+* * * *
+*     *
+*     *
+* * * *
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   for(int i=0;i<a;i++,System.out.println()){
+       for(int j=0;j<a;j++){
+           if(i==j || (a-1)-j==i)//second condition can be i+j==4(ie, a-1)
+           System.out.print("* ");
+           else
+           System.out.print("  ");
+       }
+   }
+}
+}
+*        *
+  *    *
+    *
+  *    *
+*        *
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   for(int i=0;i<a;i++,System.out.println()){
+       for(int j=0;j<a;j++){
+           if((i+j)%2==0) //0 is printed in both i,j is even . and 1 is both i,j is odd.
+           System.out.print("0 ");
+           else
+           System.out.print("1 ");
+       }
+   }
+
+}
+}
+
+0 1 0 1
+1 0 1 0
+0 1 0 1
+1 0 1 0
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   for(int i=0;i<a;i++,System.out.println()){
+       for(int j=0;j<a;j++){
+           if((i+j)%2==0||i==0||i==a-1||j==0||j==a-1)
+           System.out.print("* ");
+           else
+           System.out.print("  ");
+       }
+   }
+
+}
+}
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   for(int i=0;i<a;i++,System.out.println()){
+       for(int j=0;j<a;j++){
+           if(i==j|| i+j==a-1 ||i==0||i==a-1||j==0||j==a-1)
+           System.out.print("* ");
+           else
+           System.out.print("  ");
+       }
+   }
+
+}
+}
+
+* * * * *
+* *   * *
+*   *   *
+* *   * *
+* * * * *
+
+==> Data Structures
+• When memory is allocated continuously, the memory blocks are
+organized in a systematic manner.
+• Data from the program is stored in the main memory (RAM). To store
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data
+Structure.
+Definition:
+A Data Structure is a way of organizing, storing, and managing data in memory
+so that it can be accessed and modified efficiently.
+Array
+The most basic and widely used data structure is the Array.
+What is an Array?
+An array is a collection of elements of the same data type stored in
+contiguous memory locations.
+Scalar Variable
+A scalar variable can store only one value.
+int n;
+float f;
+double x;
+char ch;
+Variable Stores
+n
+f
+x
+One integer
+One float
+One double
+Variable Stores
+ch
+Array
+int a[]=new int[5];
+One character
+Stores 5 integer values using a single variable name.
+Advantages of Array
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.  
+Syntax:
+datatype arrayname[]=new datatype[];
+
+BASIC ARRAY PROGRAM :
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   int b[]=new int[a];
+   for(int i=0;i<a;i++){
+       b[i]=sc.nextInt();
+   }
+   for(int i=0;i<a;i++)
+   System.out.print(b[i]+"  ");
+
+}
+}
+
+SUM OF ELEMENTS IN ARRAY:
+
+import java.util.*;
+public class Main{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   int sum=0;
+   int b[]=new int[a];
+   for(int i=0;i<a;i++){
+   b[i]=sc.nextInt();
+   sum+=b[i];
+}
+   System.out.print(sum+"  ");
+}
+}
+
+COUNT OF ODD AND EVEN ELEMENTS :
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   int a=sc.nextInt();
+   int ec=0;
+   int oc=0;
+   int b[]=new int[a];
+   for(int i=0;i<a;i++){
+       b[i]=sc.nextInt();
+       if(b[i]%2==0)
+       ec++;
+       else
+       oc++;
+   }
+   System.out.print("odd count :"+oc);
+   System.out.println("even count :"+ec);
+}
+}
+
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int a[]=new int[n];
+        int c=0;
+        for(int i=0;i<n;i++){
+            a[i]=sc.nextInt();
+            if(a[i]==0)
+                c++;
+        }
+        for(int i=0;i<c;i++) // 5 ==> 0 1 0 1 0 ==> 0 0 0 1 1
+            a[i]=0;
+       
+        for(int i=c;i<n;i++){
+            a[i]=1;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(a[i]+" ");
+           
+           
+       
+    }
+}
 
