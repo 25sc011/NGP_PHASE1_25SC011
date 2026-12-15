@@ -11,7 +11,7 @@ public class Main
 		System.out.println(G);
 	}
 }
-2.
+2.STRING DELETE
 import java.util.*;
 public class Main
 {
