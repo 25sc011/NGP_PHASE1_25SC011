@@ -51,3 +51,28 @@ public class Main
 		System.out.print(arr[i]+" ");
 	}
 }
+3.SELECTION SORTING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int arr[] = new int[n];
+	    for(int i=0; i<n; i++ )
+	    arr[i] = sc.nextInt();
+	    for(int i =0; i<n; i++){
+	        int m =i;
+	        for(int j=0;j<i+1; j++){
+	            if(arr[j]>arr[m]){
+	                m =j;
+	               int temp = arr[i];
+	               arr[i] = arr[m];
+	               arr[m] = temp;
+	            }
+	        }
+	    }
+	    for(int i=0; i<n; i++)
+		System.out.print(arr[i]+" ");
+	}
+}
