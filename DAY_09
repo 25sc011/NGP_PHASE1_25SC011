@@ -1,1 +1,13 @@
-
+1.DEFAULT CONSTRUCTORS
+class Main
+{
+    int rollno;
+	String name;
+	Main(){
+	System.out.print(rollno+ " "+name);
+	}
+	public static void main(String [] args){
+	    Main obj = new Main();
+	
+	}	
+}
