@@ -1,1 +1,24 @@
+1.SINGLE INHERITENCE
+class grandmother
+{
+    void gen1(){
+        System.out.println("coins");
+}
+}
 
+class mother extends grandmother
+{
+    void gen2(){
+        System.out.println("rupees");
+}
+}
+
+public class Main
+{
+	public static void main(String[] args) {
+	    mother m = new mother();
+	    m.gen1();
+	    m.gen2();
+		System.out.println("inheritance succcssfully");
+	}
+}
