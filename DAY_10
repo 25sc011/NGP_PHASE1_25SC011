@@ -79,3 +79,39 @@ public class Main
 		System.out.println("inheritance succcssfully");
 	}
 }
+4.HYBRID INHERITENCE
+class grandfather{
+    void grfa(){
+        System.out.println("diamond");
+    }
+}
+class father extends grandfather{
+    void fa(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("silver");
+    }
+}
+class mother extends father{
+    void mo(){
+        System.out.println("money");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+   son s = new son();
+   s.grfa();
+   s.fa();
+   s.so();
+   mother m = new mother();
+   m.mo();
+}
+}
+
+
+
+
