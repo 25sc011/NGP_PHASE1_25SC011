@@ -51,3 +51,31 @@ public class Main
 		System.out.println("inheritance succcssfully");
 	}
 }
+3.HIERARCHIAL INHERITENCE
+class grandmother
+{
+    void gen1(){
+        System.out.println("coins");
+    }
+}
+
+class mother extends grandmother
+{
+    void gen2(){
+        System.out.println("rupees");
+    }
+}
+class daughter extends grandmother{
+    void gen3(){
+        System.out.println("cost");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	   daughter m = new daughter();
+	    m.gen1();
+	    m.gen3();
+		System.out.println("inheritance succcssfully");
+	}
+}
