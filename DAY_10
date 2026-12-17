@@ -111,7 +111,35 @@ public static void main(String[] args) {
    m.mo();
 }
 }
+5.USE FINAL KEYWORD
+final class grandmother
+{
+    void gen1(){
+        System.out.println("coins");
+    }
+}
 
-
+class mother extends grandmother
+{
+    void gen2(){
+        System.out.println("rupees");
+    }   
+}       
+class daughter extends grandmother{
+    void gen3(){
+        System.out.println("cost");  
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	   daughter m = new daughter();
+	    m.gen1();
+	    m.gen3();
+		System.out.println("family");
+	}
+}
+OUTPUT :  error: cannot inherit from final grandmother
+class mother extends grandmother
 
 
