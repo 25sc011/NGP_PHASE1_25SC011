@@ -1,1 +1,21 @@
+1.NUMBERS OF PARAMETER 
+import java.util.*;
+class Main{
+    void add(int j,int v){
+        System.out.println(j+v);
+    }
+    void add(int j,int u,int v){
+        System.out.println(j+u+v);
+    }
 
+
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int j = sc.nextInt();
+	    int u = sc.nextInt();
+	    int v = sc.nextInt();
+		Main m = new Main();
+		m.add(j,v);
+		m.add(j,u,v);
+	}
+}
