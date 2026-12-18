@@ -135,7 +135,39 @@ class Student {
         System.out.println("Total Marks: " + total);
     }
 }
+
+import java.util.*;
+
+class payment
+{
+    void pay()
+    {
+        System.out.println("payment should be processed by banking");
+    }
+}
+class gpay extends payment
+{
+    void pay()
+    {
+        System.out.println("pin is required");
+    }
+}
+class creditcard extends payment
+{
+    void pay()
+    {
+        System.out.println("number is required");
+    }
+}
+public static void main(String[]args){
+    Scanner sc = new Scanner(System.in);
+    payment g = new gpay();
+    g.pay();
+    payment c = new creditcard();
+    c.pay();
+    }
     
+   
      
      
      
