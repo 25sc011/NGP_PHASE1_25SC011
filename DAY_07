@@ -1,4 +1,4 @@
-11.STRING APPEND
+1.STRING APPEND
 import java.util.*;
 public class Main
 {
