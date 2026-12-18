@@ -1,4 +1,4 @@
-1.NUMBERS OF PARAMETER 
+1.METHOD OVERLOADING BY USING NUMBERS OF PARAMETER 
 import java.util.*;
 class Main{
     void add(int j,int v){
@@ -17,5 +17,49 @@ class Main{
 		Main m = new Main();
 		m.add(j,v);
 		m.add(j,u,v);
+	}
+}
+
+2. METHOD OVERLOADING BY USING DIFFERENT DATA TYPE.
+
+import java.util.*;
+class Main
+{
+    void display(int a ,float b ){
+        System.out.println(a+ " , " +b);
+    }
+    void display(double c , char d ){
+        System.out.println(c + " , " + d);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a =sc.nextInt();
+		float b = sc.nextFloat();
+		double c = sc.nextDouble();
+		char d = sc.next().charAt(0);
+		Main m = new Main();
+		m.display(a,b);
+		m.display(c,d);
+	}
+}
+
+3. METHOD OVERLOADING BY USING DIFFERENT ORDER OF PARAMETERS.
+
+import java.util.*;
+class Main
+{
+    void display(int a ,char b ){
+        System.out.println(a+ " , " +b);
+    }
+    void display(char b , int a){
+        System.out.println(b + " , " + a);
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a =sc.nextInt();
+		char b = sc.next().charAt(0);
+		Main m = new Main();
+		m.display(a,b);
+		m.display(b,a);
 	}
 }
