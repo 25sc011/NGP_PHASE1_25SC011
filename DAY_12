@@ -1,1 +1,15 @@
 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList moon = new ArrayList();
+	    
+	    moon.add(50);
+	    moon.add("jen");
+	    moon.add(1.100);
+	    moon.add('z');
+	    moon.add(3.51);
+		System.out.println(moon);
+	}
+}
