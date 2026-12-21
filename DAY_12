@@ -108,3 +108,27 @@ System.out.println(obj);
 
 }
 }
+
+import java.util.*;
+ class Student
+{
+public static void main(String[] args) {
+   Scanner sc =new Scanner(System.in);
+    ArrayList <Integer>obj=new ArrayList();
+    int total =   0;
+    int n = sc.nextInt();
+    System.out.print("Enter "+n+"subject Marks");
+    for (int i=0;i<n;i++)
+    {
+      obj.add(sc.nextInt());
+    }
+    for(int marks:obj){
+        System.out.print(marks+" ");
+        total+=marks;
+    }
+    
+System.out.println();
+double avg=(double)(total/n);
+System.out.println("average: "+avg);
+}
+}
