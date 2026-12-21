@@ -1,4 +1,4 @@
-
+1.
 import java.util.*;
 public class Main
 {
@@ -10,6 +10,62 @@ public class Main
 	    moon.add(1.100);
 	    moon.add('z');
 	    moon.add(3.51);
+		System.out.println(moon);
+	}
+}
+2.GENERIC TYPE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList<Float> moon = new ArrayList<Float>();
+	    
+	    
+	    moon.add(50);
+	    moon.add("jen");
+	    moon.add(1.100);
+	    moon.add('z');
+	    moon.add(3.51);
+		System.out.println(moon);
+	}
+}
+output : Main.java:8: error: incompatible types: int cannot be converted to Float
+	    moon.add(50);
+	             ^
+Main.java:9: error: incompatible types: String cannot be converted to Float
+	    moon.add("jen");
+3.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList moon = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n = sc.nextInt();
+	    for( i=0;i<n;i++)
+	    moon.add(n);
+		System.out.println(moon);
+	}
+}
+4.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList moon = new ArrayList();
+	    Scanner sc = new Scanner(System.in);
+	    int i,n;
+	    n = sc.nextInt();
+	    for( i=0;i<n;i++)
+	    moon.add(sc.nextInt());
+	    System.out.println(moon);
+	    moon.add(3.99);
+		System.out.println(moon);
+		System.out.println(moon.get(0));
+		moon.set(2,2008);
+		System.out.println(moon);
+		moon.remove(4);
 		System.out.println(moon);
 	}
 }
