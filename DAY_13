@@ -105,3 +105,57 @@ public class Main
         }
     }
 }
+3.TREESET
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	   TreeSet<Integer>ts = new TreeSet<>();
+	    ts.add(10);
+	    ts.add(20);
+	    ts.add(30);
+		System.out.println(ts);
+		ts.add(10);
+        ts.add(20);
+		ts.remove(10);
+		System.out.println(ts);
+		ts.add(10);
+		ts.add(20);
+	    ts.contains(20);
+		System.out.println(ts);
+		System.out.println(ts.size());
+		ts.clear();
+		System.out.println(ts);
+		ts.add(10);
+        ts.add(20);
+        System.out.println(ts);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        TreeSet<Integer> ts2 = new TreeSet<>();
+        ts2.add(20);
+        ts2.add(30);
+
+        ts.retainAll(ts2);
+        System.out.println(ts);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.higher(20);
+        System.out.println(ts);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        System.out.println(ts.ceiling(15));
+        ts.add(10);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.pollFirst();
+        System.out.print(ts);
+        
+	}  
+}
