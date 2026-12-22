@@ -1,0 +1,18 @@
+VECTOR BUILTIN METHODS
+Method	Meaning
+add()        	    Adds an element
+addElement()	    Adds an element
+get()	            Gets an element using index
+elementAt()	      Gets an element using index
+set()       	    Updates an element
+remove()	        Removes an element
+removeElement()	  Removes an element
+size()	          Returns number of elements
+capacity()    	  Returns current capacity
+isEmpty()	        Checks whether Vector is empty
+contains()    	  Checks whether an element exists
+firstElement()	  Returns first element
+lastElement()	    Returns last element
+clear()	          Removes all elements
+indexOf()	        Returns the index of an element
+lastIndexOf()	    Returns the last index of an element
