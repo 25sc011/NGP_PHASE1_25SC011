@@ -1,4 +1,4 @@
-TAIL RECURSION
+1.TAIL RECURSION
 class Main
 {
 	 static void display(int n) {
