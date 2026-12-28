@@ -1,4 +1,4 @@
-
+1.PRINT BEFORE -1 VALUE
 import java.util.*;
 class Node
 {  
@@ -44,5 +44,64 @@ class Main{
 	        d = sc.nextInt();
 	    }
 	    m.display();
+	}
+}
+2.COUNT EVEN OR ODD NUMBERS
+import java.util.*;
+class Node
+{  
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    int ec = 0;
+    int oc =0;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void daughter(){
+        int ec = 0;
+    int oc =0;
+        if(head==null){
+            System.out.print("Linkedlist is empty");
+            return ;
+        }
+        else{
+            Node tail = head;
+            while (tail!=null){
+                if(tail.data %2==0){
+                ec++;
+                }
+                else{
+                    oc++;
+                }
+                tail = tail.next;
+            }
+        }
+        System.out.println("even count:"+ec);
+        System.out.print("odd count: "+oc);
+    }
+	public static void main(String[] args) {
+	    Scanner sc =new Scanner(System.in);
+	    int d = sc.nextInt();
+	    Main m = new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d = sc.nextInt();
+	    }
+	    m.daughter();
 	}
 }
