@@ -56,6 +56,81 @@ d=sc.nextInt();
 m.display();
 }
 }
+2.INSERT AT ANY POSITION
+import java.util.*;
+class Node {
+	int data ;
+	Node next;
+	Node(int data) {
+		this.data = data;
+		this.next= null;
+	}
+}
+public class Main
+{
+	Node head, temp;
+	void insert(int data) {
+		Node n = new Node(data);
+		if(head == null) {
+			head = n;
+			temp = n;
+		}
+		else {
+			temp.next = n;
+			temp = n;
+		}
+	}
+	void display() {
+		if(head == null) {
+			System.out.println("list is empty");
+		}
+		else {
+			temp = head;
+			while(temp != null) {
+				System.out.print(temp.data + " ");
+				temp = temp.next;
+			}
+		}
+	}
+	void IAP(int ele, int pos) {
+		Node a = new Node(ele);
+		if(pos==1) {
+			a.next = head;
+			head = a;
+			temp = a;
+		}
+		temp = head;
+		for(int i=1 ; i<pos-1 ; i++) {
+			temp = temp.next;
+		}
+		if(temp == null) {
+			System.out.println("invalid position");
+			return;
+		}
+		a.next = temp.next;
+		temp.next =a;
+		if(a.next==null) {
+			temp=a;
+		}
+	}
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Main m = new Main();
+		int data = sc.nextInt();
+		while(data!=-1) {
+			m.insert(data);
+			data = sc.nextInt();
+		}
+		int ele = sc.nextInt();
+		int pos = sc.nextInt();
+		m.IAP(ele,pos);
+		m.display();
+	}
+}
+
+
+
+
 
 
 
