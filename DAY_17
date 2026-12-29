@@ -127,11 +127,8 @@ public class Main
 		m.display();
 	}
 }
- Doubly Linked List – Insertion at a Position
-
-
-
-import java.util.*;
+ 3.Doubly Linked List – Insertion at a Position
+ import java.util.*;
 
 class Node {
     int data;
